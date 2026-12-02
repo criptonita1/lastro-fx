@@ -1,0 +1,8 @@
+title = "lastro-fx"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Recorded public market payloads contain Solana addresses, not credentials."
+paths = ['''fixtures/recorded\.json''', '''data/anchors\.json''']
