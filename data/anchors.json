@@ -1,0 +1,14 @@
+{
+  "schema": "lastro-fx.anchor.v1",
+  "network": "devnet",
+  "program": "MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr",
+  "sha256": "0c041d010c783b11c3d02ec27706e53449cce0a705998206c8bbb7cd97f11dfe",
+  "memo": "lastro-fx.v1 0c041d010c783b11c3d02ec27706e53449cce0a705998206c8bbb7cd97f11dfe",
+  "signer": "5RwHwsp8677pyT1CLDQvhdx3wWw6RVHrwzki8zB6kD97",
+  "published": false,
+  "signature": null,
+  "slot": null,
+  "explorer": null,
+  "reason": "Public devnet RPC requestAirdrop returned HTTP 410 because the cluster faucet is closed. The hash is computed and no memo was sent. Fund the devnet signer, then run npm run publish-snapshot.",
+  "attemptedAt": "2026-12-02T13:11:18.980Z"
+}

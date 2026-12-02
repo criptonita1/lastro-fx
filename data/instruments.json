@@ -1,0 +1,81 @@
+{
+  "selfListed": {
+    "BRL": [
+      "brz",
+      "brla-digital-brla",
+      "brl1",
+      "celo-real-creal",
+      "nora-brazil-real",
+      "tenbin-brazilian-real",
+      "staked-tenbin-brazilian-real",
+      "brazilian-real"
+    ]
+  },
+  "also": [
+    {
+      "fiat": "MXN",
+      "cgId": "real-mxn",
+      "reason": "CoinGecko coin record publishes a Solana mint. The coin was not in the mxn-stablecoin category market response."
+    }
+  ],
+  "additionalMints": [
+    {
+      "fiat": "BRL",
+      "cgId": "brz",
+      "symbol": "BRZ",
+      "name": "BRZ legacy Solana mint",
+      "mint": "FtgGSFADXBtroxq8VCausXRr2of47QBf5AS1NtZCu4GD",
+      "source": "https://stables.dasmac.com/",
+      "sourceNote": "DASMAC Solana stablecoin registry. This address is not the solana platform on the CoinGecko brz record, which is queried separately."
+    }
+  ],
+  "outsideCategory": [
+    {
+      "fiat": "EUR",
+      "symbol": "VEUR",
+      "name": "VNX Euro",
+      "mint": "C4Kkr9NZU3VbyedcgutU6LKmi6MKz81sx6gRmk5pX519",
+      "source": "https://stables.dasmac.com/",
+      "sourceNote": "DASMAC registry, also listed by Goldsky solana.stablecoin_transfers. GeckoTerminal had no coingecko_coin_id on this mint when recorded. Not part of the eur-stablecoin category response."
+    },
+    {
+      "fiat": "EUR",
+      "symbol": "EUROe",
+      "name": "EUROe",
+      "mint": "2VhjJ9WxaGC3EZFwJG9BDUs9KxKCAjQY4vgd1qxgYWVg",
+      "source": "https://docs.goldsky.com/turbo-pipelines/sources/solana-stablecoin-transfers",
+      "sourceNote": "Goldsky tracked-stablecoin list. Not part of the eur-stablecoin category response."
+    }
+  ],
+  "issuerPages": [
+    {
+      "match": "euro-coin",
+      "issuer": "Circle Internet Financial Europe SAS",
+      "pages": [
+        "https://www.circle.com/eurc",
+        "https://www.circle.com/transparency",
+        "https://developers.circle.com/stablecoins/eurc-contract-addresses"
+      ]
+    },
+    {
+      "match": "brz",
+      "issuer": "Transfero",
+      "pages": ["https://transfero.com/brz-stablecoin"]
+    },
+    {
+      "match": "nora-brazil-real",
+      "issuer": "Nora",
+      "pages": []
+    },
+    {
+      "match": "xsgd",
+      "issuer": "StraitsX",
+      "pages": ["https://www.straitsx.com/xsgd"]
+    },
+    {
+      "match": "real-mxn",
+      "issuer": "Real MXN",
+      "pages": []
+    }
+  ]
+}
